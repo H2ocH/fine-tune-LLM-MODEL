@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# Modal
+.modal/
+
+# Datasets (VERY LARGE)
+*.jsonl
+*.csv
+*.xlsx
+
+# Models
+model_final/
+checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
